@@ -1,0 +1,19 @@
+{
+    "geode": "4.0.1",
+    "gd": {
+        "win": "2.2074",
+        "mac": "2.2074",
+        "android": "2.2074",
+        "ios": "2.2074"
+    },
+    "id": "yourname.my-custom-mod",
+    "name": "My Custom Mod",
+    "version": "v1.0.0",
+    "developer": "YourName",
+    "description": "Created visually with GeodeBlocks",
+    "resources": {
+        "sprites": [
+            "resources/*.png"
+        ]
+    }
+}
