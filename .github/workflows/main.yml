@@ -7,17 +7,21 @@ on:
 
 jobs:
   build:
-    name: Build ${{ matrix.platform }}
+    name: Build ${{ matrix.target }}
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
         include:
-          - platform: ios
-            os: macos-latest
-          - platform: windows
+          - target: Win64
             os: windows-latest
-          - platform: android64
+          - target: MacOS
+            os: macos-latest
+          - target: iOS
+            os: macos-latest
+          - target: Android32
+            os: ubuntu-latest
+          - target: Android64
             os: ubuntu-latest
 
     steps:
@@ -27,4 +31,5 @@ jobs:
       - name: Setup Geode SDK & Build
         uses: geode-sdk/build-geode-mod@main
         with:
-          platform: ${{ matrix.platform }}
+          target: ${{ matrix.target }}
+          combine: true
